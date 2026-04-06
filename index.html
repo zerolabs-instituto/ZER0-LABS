@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>ZERO-LABS</title>
+</head>
+<body>
+    <div class="Contenedor_Espera" id="Pantalla_Espera">
+        <div class="MenuLateral_Cubierta MenuLateral_Cubierta_Espera" id="MenuLateral_Cubierta_Espera" hidden></div>
+        <aside class="MenuLateral_Panel MenuLateral_Panel_Espera" id="MenuLateral_Panel_Espera" aria-label="Menú">
+            <button type="button" class="MenuLateral_Cerrar" id="MenuLateral_Cerrar_Espera" aria-label="Cerrar menú">×</button>
+            <p class="MenuLateral_Marca">ZERO-LABS</p>
+            <nav class="MenuLateral_Nav">
+                <button type="button" class="MenuLateral_Opcion" id="MenuEspera_Reportar">REPORTAR PROBLEMA</button>
+                <button type="button" class="MenuLateral_Opcion" id="MenuEspera_Comentario">COMENTARIO</button>
+                <button type="button" class="MenuLateral_Opcion MenuLateral_Opcion_Destacada" id="MenuEspera_Iniciar">INICIAR</button>
+            </nav>
+        </aside>
+        <div class="Espera_CuerpoPrincipal">
+            <div class="Espera_Navbar">
+                <button type="button" class="Navbar_Ajustes Navbar_Ajustes_Boton" id="MenuEspera_Abrir" aria-label="Abrir menú">
+                    <span class="Elemento_Visual"></span>
+                    <span class="Elemento_Visual"></span>
+                    <span class="Elemento_Visual"></span>
+                    <span class="Elemento_Visual"></span>
+                </button>
+                <div class="Navbar_Imagen" title="Logo ZERO-LABS"></div>
+            </div>
+
+            <div class="Espera_Info">
+                <div class="Info_Imagen"></div>
+                <div class="Info_H2">
+                    <div class="Info_textanimation">
+                        <h2>BIENVENIDO</h2>
+                    </div>
+                </div>
+                <p id="frase-dinamicaGT">Plataforma interactiva de química y biología para el aula. Repositorios animados que los alumnos abren con un código.</p>
+            </div>
+
+            <div class="Espera_Boton" id="Boton_Iniciar">
+                <div class="Boton">
+                    <h2>INICIAR</h2>
+                    <div class="Elemento_Visual">
+                        <p>&gt;</p>
+                    </div>
+                </div>
+            </div>
+
+            <h3>ZER0-LABS - INSTITUTO</h3>
+        </div>
+    </div>
+
+    <div class="Contenedor_Cargador" id="Pantalla_Cargador">
+        <!-- Placeholder animación de carga principal -->
+        <div class="Cargador_Imagen"></div>
+        <div class="Cargador_texto">
+            <h2>CARGANDO</h2>
+            <div class="Elemento_Visual">
+                <p>.</p>
+                <p>.</p>
+                <p>.</p>
+            </div>
+        </div>
+        <h3>ZERO-LABS</h3>
+    </div>
+
+    <!-- Pantalla principal -->
+    <div class="Contenedor_PanelCentral" id="Pantalla_PanelCentral">
+        <div class="MenuLateral_Cubierta MenuLateral_Cubierta_Panel" id="MenuLateral_Cubierta_Panel" hidden></div>
+        <aside class="MenuLateral_Panel MenuLateral_Panel_Central" id="MenuLateral_Panel_Central" aria-label="Menú principal">
+            <button type="button" class="MenuLateral_Cerrar" id="MenuLateral_Cerrar_Panel" aria-label="Cerrar menú">×</button>
+            <p class="MenuLateral_Marca">ZERO-LABS</p>
+            <nav class="MenuLateral_Nav">
+                <button type="button" class="MenuLateral_Opcion" id="MenuPanel_Mision" data-menu-panel="mision">MISIÓN / VISIÓN</button>
+                <button type="button" class="MenuLateral_Opcion" id="MenuPanel_Perfil" data-menu-panel="perfil">PERFIL</button>
+                <button type="button" class="MenuLateral_Opcion" id="MenuPanel_Codigo">CARGAR CÓDIGO</button>
+                <button type="button" class="MenuLateral_Opcion" id="MenuPanel_Crear">CREAR REPOSITORIO</button>
+                <button type="button" class="MenuLateral_Opcion MenuLateral_Opcion_Peligro" id="MenuPanel_Salir">SALIR</button>
+            </nav>
+        </aside>
+        <div class="PanelCentral_CuerpoEnvoltorio">
+        <div class="PanelCentral_Navbar">
+            <button type="button" class="Navbar_Ajustes Navbar_Ajustes_Boton" id="MenuPanel_Abrir" aria-label="Abrir menú">
+                <span class="Elemento_Visual"></span>
+                <span class="Elemento_Visual"></span>
+                <span class="Elemento_Visual"></span>
+                <span class="Elemento_Visual"></span>
+            </button>
+            <div class="PanelCentral_Navbar_Marca" aria-hidden="true">ZERO-LABS</div>
+        </div>
+
+        <div class="PanelCentral_Scroll">
+            <div class="PanelCentral_info">
+                <div class="Hero_Main_Layout">
+                <!-- Línea 1: El cursor aquí desaparece al terminar -->
+                    <div class="Hero_Line_One">
+                        <h2 class="Hero_Text">BIENVENIDO A</h2>
+                    </div>
+
+                <!-- Línea 2: El cursor aquí está oculto hasta que empieza el tipeo -->
+                    <div class="Hero_Line_Two">
+                        <h2 class="Hero_Text Hero_Red">ZERO-LABS</h2>
+                    </div>      
+                </div>
+
+
+
+                <p class="PanelCentral_Subtitulo">En Zero-Labs, transformamos tus ideas y apuntes en páginas web interactivas en segundos. Deja de leer el contenido, empieza a vivirlo.</p>
+                <div class="Info_Carrusel" id="Info_Carrusel">
+                    <div class="Carrusel_Vista">
+                        <div class="Carrusel_Pista" id="Carrusel_Pista">
+                            <div class="Carrusel_Item">
+                                <div class="Carrusel_Item_Contenido">
+                                    <h3 class="Carrusel_Item_Titulo">Qué es ZERO-LABS</h3>
+                                    <p class="Carrusel_Item_Texto">Repositorios educativos con HTML, CSS y JS que se ejecutan en el dispositivo del alumno. El servidor solo guarda archivos y códigos.</p>
+                                </div>
+                            </div>
+                            <div class="Carrusel_Item">
+                                <div class="Carrusel_Item_Contenido">
+                                    <h3 class="Carrusel_Item_Titulo">Cómo participa el alumno</h3>
+                                    <p class="Carrusel_Item_Texto">Ingresa el código que el profesor comparte en clase y abre el repositorio al instante, sin instalaciones.</p>
+                                </div>
+                            </div>
+                            <div class="Carrusel_Item">
+                                <div class="Carrusel_Item_Contenido">
+                                    <h3 class="Carrusel_Item_Titulo">Mini chat con contexto</h3>
+                                    <p class="Carrusel_Item_Texto">Mientras estudias, un asistente entiende qué material estás viendo. La conexión real a la API se activará después.</p>
+                                </div>
+                            </div>
+                            <div class="Carrusel_Item">
+                                <div class="Carrusel_Item_Contenido">
+                                    <h3 class="Carrusel_Item_Titulo">Creado en el instituto</h3>
+                                    <p class="Carrusel_Item_Texto">Profesores y alumnos pueden crear repositorios en modo manual o con ayuda de IA. Los contenidos oficiales abajo son ejemplos de la plataforma.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="Carrusel_Puntos" id="Carrusel_Puntos" role="tablist" aria-label="Carrusel informativo">
+                        <button type="button" class="Carrusel_Punto activo" data-slide="0" aria-label="Slide 1"></button>
+                        <button type="button" class="Carrusel_Punto" data-slide="1" aria-label="Slide 2"></button>
+                        <button type="button" class="Carrusel_Punto" data-slide="2" aria-label="Slide 3"></button>
+                        <button type="button" class="Carrusel_Punto" data-slide="3" aria-label="Slide 4"></button>
+                    </div>
+                </div>
+            </div>
+
+            <section class="PanelCentral_Seccion RepositoriosOficiales" aria-labelledby="Titulo_RepositoriosOficiales">
+                <div class="Banner_Decorativo Banner_Recursos"></div>
+                <h2 class="RepositoriosOficiales_Titulo" id="Titulo_RepositoriosOficiales">Recursos ZERO-LABS</h2>
+                <p class="RepositoriosOficiales_Subtitulo">Material de ejemplo publicado por la plataforma (no requiere código).</p>
+                <div class="Barra_BusquedaRecursos">
+                    <input type="search" class="Barra_BusquedaRecursos_Input" id="Input_BusquedaRecursos" placeholder="Buscar recurso..." autocomplete="off">
+                    <button type="button" class="Barra_BusquedaRecursos_Lupa" id="Btn_BusquedaRecursos_Lupa" aria-label="Buscar recurso">⌕</button>
+                </div>
+                <!-- Espacio reservado: resultados de búsqueda de recursos (lógica en sprint posterior) -->
+                <div class="Barra_BusquedaRecursos_Resultados" id="Contenedor_ResultadosBusquedaRecursos" aria-live="polite"></div>
+            </section>
+
+            <section class="PanelCentral_Seccion Recursos_SeccionCategoria" aria-labelledby="Titulo_Seccion_IA">
+                <h3 class="Recursos_SeccionCategoria_Titulo" id="Titulo_Seccion_IA">Inteligencia artificial</h3>
+                <div class="Recursos_CarrilScroll" role="list">
+                    <button type="button" class="Tarjeta_RecursoCarril" data-contenedor-titulo="Mejores herramientas del 2026" data-recurso-titulo="Mejores herramientas del 2026" data-recurso-url="others/ia/herramientas2026/index.html" role="listitem">
+                        <span class="Tarjeta_RecursoCarril_Media"></span>
+                        <span class="Tarjeta_RecursoCarril_Nombre">Mejores herramientas del 2026</span>
+                    </button>
+                    <button type="button" class="Tarjeta_RecursoCarril" data-contenedor-titulo="Cómo funciona la IA" data-recurso-titulo="Cómo funciona la IA" data-recurso-url="others/ia/como-funciona-ia/index.html" role="listitem">
+                        <span class="Tarjeta_RecursoCarril_Media"></span>
+                        <span class="Tarjeta_RecursoCarril_Nombre">Cómo funciona la IA</span>
+                    </button>
+                    <button type="button" class="Tarjeta_RecursoCarril" data-contenedor-titulo="Riesgos y oportunidades" data-recurso-titulo="Riesgos y oportunidades" data-recurso-url="others/ia/riesgos-oportunidades/index.html" role="listitem">
+                        <span class="Tarjeta_RecursoCarril_Media"></span>
+                        <span class="Tarjeta_RecursoCarril_Nombre">Riesgos y oportunidades</span>
+                    </button>
+                </div>
+            </section>
+
+            <section class="PanelCentral_Seccion Recursos_SeccionCategoria" aria-labelledby="Titulo_Seccion_Lab">
+                <h3 class="Recursos_SeccionCategoria_Titulo" id="Titulo_Seccion_Lab">Laboratorios</h3>
+                <div class="Recursos_CarrilScroll" role="list">
+                    <button type="button" class="Tarjeta_RecursoCarril" data-contenedor-titulo="Herramientas" data-recurso-titulo="Herramientas" data-recurso-url="others/laboratorios/herramientas/index.html" role="listitem">
+                        <span class="Tarjeta_RecursoCarril_Media"></span>
+                        <span class="Tarjeta_RecursoCarril_Nombre">Herramientas</span>
+                    </button>
+                    <button type="button" class="Tarjeta_RecursoCarril" data-contenedor-titulo="Equipo" data-recurso-titulo="Equipo" data-recurso-url="others/laboratorios/equipo/index.html" role="listitem">
+                        <span class="Tarjeta_RecursoCarril_Media"></span>
+                        <span class="Tarjeta_RecursoCarril_Nombre">Equipo</span>
+                    </button>
+                    <button type="button" class="Tarjeta_RecursoCarril" data-contenedor-titulo="Seguridad" data-recurso-titulo="Seguridad" data-recurso-url="others/laboratorios/seguridad/index.html" role="listitem">
+                        <span class="Tarjeta_RecursoCarril_Media"></span>
+                        <span class="Tarjeta_RecursoCarril_Nombre">Seguridad</span>
+                    </button>
+                </div>
+            </section>
+
+            <section class="PanelCentral_Seccion Recursos_SeccionCategoria" aria-labelledby="Titulo_Seccion_Quimica">
+                <h3 class="Recursos_SeccionCategoria_Titulo" id="Titulo_Seccion_Quimica">Química</h3>
+                <div class="Recursos_CarrilScroll" role="list">
+                    <button type="button" class="Tarjeta_RecursoCarril" data-contenedor-titulo="Contenido en desarrollo" data-recurso-titulo="Contenido en desarrollo" data-recurso-url="others/quimica/placeholder-quimica/index.html" role="listitem">
+                        <span class="Tarjeta_RecursoCarril_Media"></span>
+                        <span class="Tarjeta_RecursoCarril_Nombre">Contenido en desarrollo</span>
+                    </button>
+                </div>
+            </section>
+
+            <section class="PanelCentral_Seccion Recursos_SeccionCategoria" aria-labelledby="Titulo_Seccion_Bio">
+                <h3 class="Recursos_SeccionCategoria_Titulo" id="Titulo_Seccion_Bio">Biología</h3>
+                <div class="Recursos_CarrilScroll" role="list">
+                    <button type="button" class="Tarjeta_RecursoCarril" data-contenedor-titulo="Contenido en desarrollo" data-recurso-titulo="Contenido en desarrollo" data-recurso-url="others/biologia/placeholder-biologia/index.html" role="listitem">
+                        <span class="Tarjeta_RecursoCarril_Media"></span>
+                        <span class="Tarjeta_RecursoCarril_Nombre">Contenido en desarrollo</span>
+                    </button>
+                </div>
+            </section>
+
+            <section class="PanelCentral_Seccion Seccion_RepositoriosCargados" aria-labelledby="Titulo_RepositoriosCargados">
+                <div class="Banner_Decorativo Banner_Codigos"></div>
+                <h3 class="Recursos_SeccionCategoria_Titulo" id="Titulo_RepositoriosCargados">Repositorios cargados</h3>
+                <div class="Barra_BusquedaRecursos Barra_BusquedaRecursos_Compacta">
+                    <input type="search" class="Barra_BusquedaRecursos_Input" id="Input_FiltroReposCargados" placeholder="Filtrar repositorios…" autocomplete="off">
+                    <button type="button" class="Barra_BusquedaRecursos_Lupa" aria-label="Filtrar">⌕</button>
+                </div>
+                <div class="RepositoriosCargados_Vacio" id="RepositoriosCargados_Vacio">
+                    <div class="RepositoriosCargados_Vacio_Media"></div>
+                    <p class="RepositoriosCargados_Vacio_Texto">Aún no hay repositorios cargados. Ingresa un código para empezar.</p>
+                </div>
+                <div class="RepositoriosCargados_Lista" id="RepositoriosCargados_Lista" hidden></div>
+            </section>
+
+            <section class="PanelCentral_Seccion Seccion_Maker" aria-labelledby="Titulo_Maker">
+                <div class="Banner_Decorativo Banner_Maker"></div>
+                <h3 class="Recursos_SeccionCategoria_Titulo" id="Titulo_Maker">Maker</h3>
+                <button type="button" class="Tarjeta_MakerMisRepos" id="Btn_Maker_Abrir">
+                    <span class="Tarjeta_MakerMisRepos_Titulo">Mis repositorios</span>
+                    <span class="Tarjeta_MakerMisRepos_Sub">Crea y gestiona tus repositorios</span>
+                </button>
+            </section>
+
+            <footer class="PanelCentral_Footer" role="contentinfo">
+                <p class="PanelCentral_Footer_Marca">ZERO-LABS</p>
+                <p class="PanelCentral_Footer_Texto">Plataforma educativa para el Instituto. Química y biología más interactivas.</p>
+                <p class="PanelCentral_Footer_Creditos">Desarrollado como proyecto de seminario · <span id="Footer_Anio">2026</span></p>
+            </footer>
+        </div>
+
+        
+        </div>
+        <button type="button" class="PanelCentral_FABuscar" id="Btn_Abrir_Busqueda" aria-label="Buscar repositorio por código">
+            <span class="PanelCentral_FABuscar_Icono" aria-hidden="true">#</span>
+            <span class="PanelCentral_FABuscar_Texto">Código</span>
+        </button>
+    </div>
+
+    <!-- Búsqueda por código -->
+    <div class="Contenedor_BusquedaRepositorio" id="Pantalla_BusquedaRepositorio">
+        <header class="Busqueda_Cabecera">
+            <button type="button" class="Boton_Volver" id="Btn_Busqueda_Volver" aria-label="Volver al inicio">←</button>
+            <h2 class="Busqueda_TituloPantalla">Buscar repositorio</h2>
+        </header>
+        <div class="Busqueda_Cuerpo">
+            <label class="Busqueda_Etiqueta" for="Input_CodigoRepositorio">Código del repositorio</label>
+            <div class="Busqueda_CampoFila">
+                <input type="text" class="Busqueda_Input" id="Input_CodigoRepositorio" placeholder="Ej. DEMO123" autocomplete="off">
+                <button type="button" class="Boton_Primario" id="Btn_BuscarRepositorio">Buscar</button>
+            </div>
+            <div class="Busqueda_Cargando" id="Busqueda_Cargando" hidden>
+                <div class="Cargando_Sutil_Barra"><div class="Cargando_Sutil_Relleno" id="Busqueda_Cargando_Relleno"></div></div>
+                <p class="Cargando_Sutil_Texto">Buscando en el instituto…</p>
+            </div>
+            <div class="Busqueda_Error" id="Busqueda_NoEncontrado" hidden>
+                <p>No encontramos un repositorio con ese código. Revisa con tu profesor o intenta de nuevo.</p>
+            </div>
+            <div class="Busqueda_ResultadoOK" id="Busqueda_ResultadoOK" hidden>
+                <h3 class="Busqueda_ResultadoTitulo">Repositorio encontrado</h3>
+                <article class="Tarjeta_PreviewBusqueda">
+                    <div class="Tarjeta_PreviewBusqueda_Media"></div>
+                    <div class="Tarjeta_PreviewBusqueda_Cuerpo">
+                        <h4 class="Tarjeta_PreviewBusqueda_Nombre" id="Preview_Nombre">—</h4>
+                        <p class="Tarjeta_PreviewBusqueda_Autor"><span class="Etiqueta">Autor:</span> <span id="Preview_Autor">—</span></p>
+                        <p class="Tarjeta_PreviewBusqueda_Desc" id="Preview_Desc">—</p>
+                        <button type="button" class="Boton_Primario Boton_Ancho" id="Btn_Abrir_Repositorio_Busqueda">Abrir repositorio</button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </div>
+
+    <!-- Vista alumno / contenido -->
+    <div class="Contenedor_VistaRepositorio" id="Pantalla_VistaRepositorio">
+        <header class="Vista_Cabecera">
+            <button type="button" class="Boton_Volver" id="Btn_Vista_Volver" aria-label="Volver">←</button>
+            <div class="Vista_EncabezadoTextos">
+                <h2 class="Vista_TituloRepo" id="Vista_NombreRepo">—</h2>
+                <p class="Vista_AutorRepo"><span class="Etiqueta">Autor:</span> <span id="Vista_AutorRepo_Texto">—</span></p>
+            </div>
+        </header>
+        <main class="Vista_AreaContenido" id="Vista_AreaContenido" aria-label="Contenido del repositorio">
+            <div class="Vista_PlaceholderContenido">
+                <p>Aquí se incrustará el HTML del repositorio (iframe o contenedor según implementación futura).</p>
+            </div>
+        </main>
+        <div class="Vista_MiniChat" id="Vista_MiniChat">
+            <button type="button" class="MiniChat_Barra" id="MiniChat_Toggle" aria-expanded="false" aria-controls="MiniChat_Panel">
+                <span class="MiniChat_Barra_Icono" aria-hidden="true">◆</span>
+                <span class="MiniChat_Barra_Texto">Asistente del repositorio</span>
+                <span class="MiniChat_Barra_Chevron" aria-hidden="true">▼</span>
+            </button>
+            <div class="MiniChat_Panel" id="MiniChat_Panel" hidden>
+                <div class="MiniChat_Mensajes" id="MiniChat_Mensajes" role="log" aria-live="polite"></div>
+                <div class="MiniChat_Entrada">
+                    <input type="text" class="MiniChat_Input" id="MiniChat_Input" placeholder="Escribe tu duda…" autocomplete="off">
+                    <button type="button" class="Boton_Primario MiniChat_BotonEnviar" id="MiniChat_Enviar">Enviar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Creación: manual + IA -->
+    <div class="Contenedor_CreacionRepositorio" id="Pantalla_CreacionRepositorio">
+        <header class="Creacion_Cabecera">
+            <button type="button" class="Boton_Volver" id="Btn_Creacion_Volver" aria-label="Volver">←</button>
+            <h2 class="Creacion_TituloPantalla">Nuevo repositorio</h2>
+        </header>
+        <div class="Creacion_Segmentos" role="tablist" aria-label="Modo de creación">
+            <button type="button" class="Creacion_Segmento activo" id="Btn_Modo_Manual" role="tab" aria-selected="true">Manual</button>
+            <button type="button" class="Creacion_Segmento" id="Btn_Modo_IA" role="tab" aria-selected="false">Asistido por IA</button>
+        </div>
+        <div class="Creacion_Scroll">
+            <section class="Creacion_Modulo" id="Creacion_Manual" role="tabpanel">
+                <label class="Creacion_Etiqueta" for="Input_Manual_Nombre">Nombre</label>
+                <input type="text" class="Creacion_Input" id="Input_Manual_Nombre" placeholder="Título del repositorio">
+                <label class="Creacion_Etiqueta" for="Input_Manual_Desc">Descripción</label>
+                <textarea class="Creacion_Textarea" id="Input_Manual_Desc" rows="3" placeholder="Breve descripción para quien abra el código"></textarea>
+                <label class="Creacion_Etiqueta" for="Area_Manual_Contenido">Contenido</label>
+                <div class="Creacion_PlaceholderArea" id="Area_Manual_Contenido">
+                    <p>Zona para el editor de archivos o carga de carpeta (pendiente).</p>
+                </div>
+                <div class="Creacion_FilaBotones">
+                    <button type="button" class="Boton_SecundarioPanel" id="Btn_Manual_Prevista">Previsualizar</button>
+                    <button type="button" class="Boton_Primario" id="Btn_Manual_Publicar">Publicar</button>
+                </div>
+            </section>
+            <section class="Creacion_Modulo" id="Creacion_IA" role="tabpanel" hidden>
+                <label class="Creacion_Etiqueta" for="Input_IA_Tema">Tema</label>
+                <input type="text" class="Creacion_Input" id="Input_IA_Tema" placeholder="Ej. Fotosíntesis">
+                <label class="Creacion_Etiqueta" for="Select_IA_Nivel">Nivel educativo</label>
+                <select class="Creacion_Select" id="Select_IA_Nivel">
+                    <option>Secundaria</option>
+                    <option>Bachillerato</option>
+                    <option>Otro</option>
+                </select>
+                <label class="Creacion_Etiqueta" for="Select_IA_Tipo">Tipo de contenido</label>
+                <select class="Creacion_Select" id="Select_IA_Tipo">
+                    <option>Animación</option>
+                    <option>Explicación</option>
+                    <option>Ejercicio</option>
+                </select>
+                <label class="Creacion_Etiqueta" for="Input_IA_Notas">Notas adicionales</label>
+                <textarea class="Creacion_Textarea" id="Input_IA_Notas" rows="3" placeholder="Objetivos, tiempo de clase, etc."></textarea>
+                <button type="button" class="Boton_Primario Boton_Ancho" id="Btn_IA_Generar">Generar borrador</button>
+                <div class="Creacion_CargandoIA" id="Creacion_CargandoIA" hidden>
+                    <div class="Cargando_Sutil_Barra"><div class="Cargando_Sutil_Relleno" id="Creacion_CargandoIA_Relleno"></div></div>
+                    <p class="Cargando_Sutil_Texto" id="Creacion_CargandoIA_Texto">Generando estructura…</p>
+                </div>
+                <div class="Creacion_PreviewIA" id="Creacion_ResultadoIA" hidden>
+                    <h3 class="Creacion_PreviewIA_Titulo">Vista previa del borrador</h3>
+                    <div class="Creacion_PreviewIA_Caja" id="Creacion_ResultadoIA_Texto"></div>
+                    <div class="Creacion_FilaBotones">
+                        <button type="button" class="Boton_SecundarioPanel" id="Btn_IA_Regenerar">Volver a generar</button>
+                        <button type="button" class="Boton_Primario" id="Btn_IA_AceptarPublicar">Aceptar y publicar</button>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <!-- Previsualización antes de publicar -->
+    <div class="Contenedor_PrevisualizacionRepositorio" id="Pantalla_PrevisualizacionRepositorio">
+        <header class="Prev_Cabecera">
+            <h2 class="Prev_TituloPantalla">Previsualización</h2>
+            <p class="Prev_Subtitulo">Así verá el alumno el repositorio.</p>
+        </header>
+        <main class="Prev_AreaAlumno" id="Prev_AreaAlumno" aria-label="Vista alumno simulada">
+            <div class="Prev_PlaceholderContenido">
+                <p id="Prev_TextoResumen">—</p>
+            </div>
+        </main>
+        <div class="Prev_Acciones">
+            <button type="button" class="Boton_SecundarioPanel" id="Btn_Prev_Volver">Editar / volver</button>
+            <button type="button" class="Boton_Primario" id="Btn_Prev_Confirmar">Confirmar y publicar</button>
+        </div>
+        <div class="Prev_PublicacionCodigo" id="Prev_BloqueCodigo" hidden>
+            <p class="Prev_CodigoEtiqueta">Código para compartir con la clase</p>
+            <p class="Prev_CodigoValor" id="Texto_CodigoPublicado">—</p>
+            <button type="button" class="Boton_SecundarioPanel Boton_Ancho" id="Btn_Prev_ListoPanel">Ir al panel principal</button>
+        </div>
+    </div>
+
+    <!-- Login Local Celular (Vertical) -->
+    <div class="Overlay_Fondo Overlay_LoginLocal_Celular" id="Overlay_LoginLocal_Celular" hidden>
+        <div class="Overlay_Panel Overlay_Panel_Login_Celular">
+            <!-- Panel Superior: Imagen -->
+            <div class="Login_Panel_Imagen" id="miContenedorInicioSesionCell">
+                <div class="Login_Imagen_Capa2Cell">
+                    <div class="Login_Imagen_Capa2CellRealtive">
+                        <div class="Elemnto_PC_Login1 Login1ApaptacionCell">
+                            <p>ZERO-LABS</p>
+                            <p>ZERO-LABS</p>
+                            <p>ZERO-LABS</p>
+                        </div>
+                        
+                        <div class="Elemnto_PC_Login2 Login2ApaptacionCell"></div>
+                        <div class="Elemento_Visual6 Login6ApaptacionCell">
+                            <p>ESTE ES EL MANDAMIENTO QUE NOS UNE: QUE NOS AMEMOS LOS UNOS A LOS OTROS COMO ÉL NOS AMÓ. NADIE TIENE MAYOR AMOR QUE ESTE, QUE UNO PONGA SU VIDA POR SUS AMIGOS; PORQUE EN LA ENTREGA VOLUNTARIA SE REVELA LA VERDADERA LUZ DEL MUNDO.</p>
+                        </div>
+                        <div class="Elemento_Visual7 Login7ApaptacionCell">
+                            <p>ERROR: M2BP-509</p>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+            <!-- Panel Inferior: Formulario -->
+            <div class="Login_Panel_Formulario">
+                <div class="Login_Cabecera">
+                    <div class="Login_Logo_Imagen"></div>
+            
+                    <div class="Typing_Text_Wrapper">
+                        <h2 class="Typing_Content">ZERO-LABS</h2>
+                    </div>
+
+                </div>
+                <p class="Login_Subtitulo">Inicia sesión en tu cuenta</p>
+                
+                <div class="Login_Form_Grupo">
+                    <label class="Login_Etiqueta" for="Login_Usuario_Cel">INGRESA TU CORREO</label>
+                    <input type="text" class="Login_Input" id="Login_Usuario_Cel" placeholder="ejemplo@gmail.com">
+
+                </div>
+                
+                <div class="Login_Form_Grupo">
+                    <label class="Login_Etiqueta" for="Login_Pass_Cel">CONTRASEÑA</label>
+                    <input type="password" class="Login_Input" id="Login_Pass_Cel" placeholder="••••••">
+                    <a href="#" class="Login_Link_Pequeño">¿Olvidaste tu contraseña?</a>
+                </div>
+
+                <button type="button" class="Boton_Primario Boton_Ancho botonloginCell" id="Btn_Login_Acceder_Cel">ENTRAR</button>
+                <button type="button" class="Boton_Primario Boton_Ancho" id="Btn_Login_Acceder_Cel">ENTRAR SIN CUENTA</button>
+                
+                <div class="Login_Pie_Links">
+                    <p>¿No tienes cuenta? <a href="#" class="Login_Link">Regístrate</a></p>
+                    <button type="button" class="Login_Boton_Cerrar" id="Btn_CerrarLoginLocal_Cel">CERRAR</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Login Local PC (Horizontal) -->
+    <div class="Overlay_Fondo Overlay_LoginLocal_PC" id="Overlay_LoginLocal_PC" hidden>
+        <div class="Overlay_Panel Overlay_Panel_Login_PC">
+            <!-- Izquierda: Formulario -->
+            <div class="Login_Panel_Formulario_PC">
+                <div class="Typing_Container_Main">
+                    <div class="Typing_Logo_Square"></div>
+                    <div class="Typing_Text_Wrapper">
+                        <h2 class="Typing_Content">ZERO-LABS</h2>
+                    </div>
+                </div>
+
+                <p class="Login_Subtitulo">Inicia sesión en tu cuenta</p>
+                
+                <div class="Login_Form_Grupo">
+                    <label class="Login_Etiqueta" for="Login_Usuario_PC">INGRESA TU CORREO</label>
+                    <input type="text" class="Login_Input" id="Login_Usuario_PC" placeholder="ejemplo@gmail.com">
+                </div>
+                
+                <div class="Login_Form_Grupo">
+                    <label class="Login_Etiqueta" for="Login_Pass_PC">CONTRASEÑA</label>
+                    <input type="password" class="Login_Input" id="Login_Pass_PC" placeholder="••••••">
+                    <a href="#" class="Login_Link_Pequeño">¿Olvidaste tu contraseña?</a>
+                </div>
+
+                <button type="button" class="Boton_Primario Boton_Ancho Boton_Login" id="Btn_Login_Acceder_PC">ENTRAR</button>
+                <button type="button" class="Boton_Primario Boton_Ancho Boton_LoginSinCuenta" id="Btn_Login_Acceder_PC">ENTRAR SIN CUENTA</button>               
+                <div class="Login_Pie_Links">
+                    <p>¿No tienes una cuenta? <a href="#" class="Login_Link">Regístrate</a></p>
+                    <button type="button" class="Login_Boton_Cerrar" id="Btn_CerrarLoginLocal_PC">CERRAR</button>
+                </div>
+            </div>
+
+            <!-- Derecha: Imagen -->
+            <div class="Login_Panel_Imagen_PC" id="miContenedorInicioSesionPC">
+                <div class="Login_Imagen_Capa_PC">
+                    <div class="Elemnto_PC_Login1">
+                        <p>ZERO-LABS</p>
+                        <p>ZERO-LABS</p>
+                        <p>ZERO-LABS</p>
+                    </div>
+                    <div class="Elemnto_PC_Login2"></div>
+                    <div class="Elemnto_PC_Login3">
+                        <div class="SeudoElemento"></div>
+                        <div class="SeudoElemento"></div>
+                        <div class="SeudoElemento"></div>
+                        <div class="SeudoElemento"></div>
+                        <div class="SeudoElemento"></div>
+                        <div class="SeudoElemento"></div>
+                        <div class="SeudoElemento"></div>
+                        <div class="SeudoElemento"></div>
+                        <div class="SeudoElemento"></div>
+                    </div>
+                    <div class="Elemnto_PC_Login4">
+                        <p>PAZ PARA <br>EL MUNDO...</p>
+                    </div>
+                    <div class="Elemnto_PC_Login5">
+                        <p id="fecha-actual"></p>
+                    </div>
+                    <div class="Elemento_Visual6">
+                        <p>ESTE ES EL MANDAMIENTO QUE NOS UNE: QUE NOS AMEMOS LOS UNOS A LOS OTROS COMO ÉL NOS AMÓ. NADIE TIENE MAYOR AMOR QUE ESTE, QUE UNO PONGA SU VIDA POR SUS AMIGOS; PORQUE EN LA ENTREGA VOLUNTARIA SE REVELA LA VERDADERA LUZ DEL MUNDO.</p>
+                    </div>
+                     <div class="Elemento_Visual7">
+                        <p>ERROR: M2BP-509</p>
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Reportar / Comentario (mismo panel, título dinámico) -->
+    <div class="Overlay_Fondo" id="Overlay_FormularioInstitucional" hidden>
+        <div class="Overlay_Panel">
+            <h2 class="Overlay_Panel_Titulo" id="Overlay_Formulario_Titulo">—</h2>
+            <label class="Creacion_Etiqueta" for="Input_FormInst_Asunto">Asunto</label>
+            <input type="text" class="Creacion_Input" id="Input_FormInst_Asunto">
+            <label class="Creacion_Etiqueta" for="Textarea_FormInst_Desc">Descripción</label>
+            <textarea class="Creacion_Textarea" id="Textarea_FormInst_Desc" rows="4"></textarea>
+            <div class="Overlay_Panel_FilaBotones">
+                <!-- INTEGRACIÓN: mailto provisional; sustituir por endpoint del instituto -->
+                <button type="button" class="Boton_Primario" id="Btn_FormInst_Enviar">Enviar</button>
+                <button type="button" class="Boton_SecundarioPanel" id="Btn_FormInst_Cerrar">Cancelar</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="Overlay_Fondo" id="Overlay_TextoInstitucional" hidden>
+        <div class="Overlay_Panel Overlay_MisionVision">
+            <div class="Overlay_Imagen_MisioNVision" id="miContenedorMisionVision">
+                <h2>MISIÓN / VISIÓN</h2>
+                <P>El instituto ZERO-LABS es una institución de investigación y desarrollo en tecnología de la información y la comunicación. Nuestra misión es proporcionar a nuestros usuarios una experiencia de aprendizaje y de crecimiento en el campo de la tecnología.</p>
+            </div>
+            <button type="button" class="Boton_SecundarioPanel Boton_Ancho Boton_misionVision" id="Btn_Cerrar_TextoInstitucional">CERRAR</button>
+        </div>
+    </div>
+
+    <div class="Overlay_Fondo" id="Overlay_PerfilUsuario" hidden>
+        <div class="Overlay_Panel">
+            <h2 class="Overlay_Panel_Titulo">Perfil</h2>
+            <div class="PerfilUsuario_PlaceholderFoto" id="PerfilUsuario_Foto" title="Foto desde Google tras login OAuth"></div>
+            <p class="PerfilUsuario_Nombre" id="PerfilUsuario_Nombre">—</p>
+            <p class="PerfilUsuario_Email" id="PerfilUsuario_Email">—</p>
+            <button type="button" class="Boton_SecundarioPanel Boton_Ancho" id="Btn_Cerrar_PerfilUsuario">Cerrar</button>
+        </div>
+    </div>
+
+    <div class="Overlay_Fondo" id="Overlay_ListaRecursos" hidden>
+        <div class="Overlay_Panel Overlay_Panel_Lista">
+            <h2 class="Overlay_Panel_Titulo" id="Overlay_ListaRecursos_Titulo">—</h2>
+            <div class="Overlay_ListaRecursos_Items" id="Overlay_ListaRecursos_Items"></div>
+            <button type="button" class="Boton_SecundarioPanel Boton_Ancho" id="Btn_Cerrar_ListaRecursos">Cerrar</button>
+        </div>
+    </div>
+
+    <div class="Overlay_Fondo" id="Overlay_MakerRepos" hidden>
+        <div class="Overlay_Panel Overlay_Panel_Lista">
+            <h2 class="Overlay_Panel_Titulo">Mis repositorios</h2>
+            <p class="Overlay_Maker_Vacio" id="Overlay_Maker_Vacio">Aún no has creado repositorios</p>
+            <div class="Overlay_Maker_Lista" id="Overlay_Maker_Lista" hidden></div>
+            <button type="button" class="Boton_SecundarioPanel Boton_Ancho" id="Btn_Cerrar_MakerRepos">Cerrar</button>
+        </div>
+    </div>
+
+    <!-- Progreso reutilizable (superposición) -->
+    <div class="Componente_Progreso" id="Componente_Progreso" hidden>
+        <div class="Progreso_Caja">
+            <div class="Progreso_Barra">
+                <div class="Progreso_Relleno" id="Progreso_Relleno"></div>
+            </div>
+            <p class="Progreso_TextoPaso" id="Progreso_TextoPaso">—</p>
+        </div>
+    </div>
+
+    <script src="js/Estilo.js"></script>
+    <script src="backend/Database.js"></script>
+    <script src="js/General.js"></script>
+    <script src="js/ProcesosIA.js"></script>
+</body>
+</html>
